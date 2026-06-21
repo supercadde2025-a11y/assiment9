@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Restaurant Gallery menu</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f2f2f2;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:30px;
+color:#333;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+width:250px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.content{
+padding:15px;
+text-align:center;
+}
+
+.content h2{
+margin-bottom:10px;
+color:#222;
+}
+
+.content p{
+color:gray;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card{
+width:45%;
+}
+
+}
+
+@media(max-width:500px){
+
+.card{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Restaurant Gallery</h1>
+
+<div class="gallery">
+
+<div class="card">
+<img src="images/pizza.jpg" alt="Pizza">
+<div class="content">
+<h2>Pizza</h2>
+<p>Pizza is a popular food made with cheese, vegetables, and different types of meat. It is enjoyed by many people around the world</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/burger.jpg" alt="Burger">
+<div class="content">
+<h2>Burger</h2>
+<p>burgers are fast foods made with bread, meat, and vegetables. They have a delicious taste and are loved by many people.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/paasto.jpg" alt="Paasto">
+<div class="content">
+<h2>Paasto</h2>
+<p>Pasta is a famous dish prepared with sauce and meat. It is one of the most enjoyed meals in many countries</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/somali tea.jpg" alt="Somali Tea">
+<div class="content">
+<h2>Somali Tea</h2>
+<p>Somali tea is a traditional drink made with spices and milk. It has a unique aroma and rich flavor.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/cake.webp" alt="cake">
+<div class="content">
+<h2>Cake</h2>
+<p>Cake is a sweet dessert commonly served during celebrations and special occasions.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/kijen.webp" alt="Chicken">
+<div class="content">
+<h2>Chicken</h2>
+<p>Grilled chicken is a healthy and delicious meal option.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/juice.jpg" alt="Juice">
+<div class="content">
+<h2>Juice</h2>
+<p>Juice is a refreshing drink made from fruits and provides many vitamins for the body.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/ice kream.jpg" alt="cream">
+<div class="content">
+<h2>Ice Cream</h2>
+<p>Ice cream is a delicious frozen dessert made with milk, cream, and various flavors</p>
+</div>
+</div>
+
+</div>
+<p>
+    copyright &copy; 2026 Restaurant Name mohamed abdiwali.
+</p>
+
+</body>
+</html>
